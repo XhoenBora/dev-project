@@ -1,0 +1,3 @@
+/home/xhoen-bora/dev-project/build/CMakeFiles/app.dir
+/home/xhoen-bora/dev-project/build/CMakeFiles/edit_cache.dir
+/home/xhoen-bora/dev-project/build/CMakeFiles/rebuild_cache.dir
